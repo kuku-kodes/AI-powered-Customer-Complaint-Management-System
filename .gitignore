@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+*.env
+
+# SQLite/db files
+*.db
+
+# Logs
+*.log
+
+# Uploads and build artifacts
+uploads/
+
+# Editor files
+.vscode/
+.DS_Store
